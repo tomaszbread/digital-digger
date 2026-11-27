@@ -23,7 +23,7 @@
 <br>
 
 <p align="left">
-  <a href="https://www.youtube.com/watch?v=ZgcCvcHajr4">
+  <a href="https://www.youtube.com/watch?v=gT_gHdG5X3U">
     <img src="docs/images/walkthrough-icon.svg" alt="Watch on YouTube" width="80" height="80">
   </a>
 </p>
@@ -39,11 +39,11 @@
 </p>
 
 <p>
-  <a href="https://www.youtube.com/watch?v=ZgcCvcHajr4"><samp>Watch on YouTube ↗</samp></a>
+  <a href="https://www.youtube.com/watch?v=gT_gHdG5X3U"><samp>Watch on YouTube ↗</samp></a>
 </p>
 
 <p align="left">
-  <a href="https://www.youtube.com/watch?v=ZgcCvcHajr4">
+  <a href="https://www.youtube.com/watch?v=gT_gHdG5X3U">
     <img src="docs/images/walkthrough-preview.svg" alt="Play the Digital Digger walkthrough on YouTube — From the crate to the chop." width="1000">
   </a>
 </p>
