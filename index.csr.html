@@ -26,22 +26,22 @@
   <link rel="preload" as="font" type="font/woff2" href="/fonts/schoolbell-latin.woff2" crossorigin="">
   <link rel="preload" as="image" type="image/webp" href="/img/dd/landing/hero-record-store.webp" fetchpriority="high">
   <style>
-    app-digital-digger-site { display: block; }
+    app-root, app-digital-digger-site { display: block; }
     html[data-dd-fonts="loading"], html[data-dd-fonts="loading"] body { background: #2d2d2d; }
-    html[data-dd-fonts="loading"] app-digital-digger-site { visibility: hidden; opacity: 0; }
+    html[data-dd-fonts="loading"] app-root { visibility: hidden; opacity: 0; }
     html[data-dd-fonts="loading"] body::after {
       content: ""; position: fixed; inset: 0; width: 54px; height: 54px; margin: auto;
       background: url('/img/dd/logo-vinyl-light.svg') center / contain no-repeat;
       animation: dd-entry-spin 1.8s linear infinite;
     }
-    html[data-dd-fonts="ready"] app-digital-digger-site,
-    html[data-dd-fonts="fallback"] app-digital-digger-site {
+    html[data-dd-fonts="ready"] app-root,
+    html[data-dd-fonts="fallback"] app-root {
       animation: dd-page-enter 550ms ease-out backwards;
     }
     @keyframes dd-entry-spin { to { transform: rotate(360deg); } }
     @keyframes dd-page-enter { from { opacity: 0; } to { opacity: 1; } }
     @media (prefers-reduced-motion: reduce) {
-      html[data-dd-fonts] app-digital-digger-site,
+      html[data-dd-fonts] app-root,
       html[data-dd-fonts] body::after { animation: none; }
     }
   </style>
@@ -79,8 +79,8 @@
       }, { once: true });
     })();
   </script>
-<link rel="stylesheet" href="styles-6G3ASE7C.css"></head>
+<link rel="stylesheet" href="styles-7FPSMRPO.css"></head>
 <body ngcm="">
-  <app-digital-digger-site></app-digital-digger-site>
-<link rel="modulepreload" href="chunk-O32C7AH7.js"><link rel="modulepreload" href="chunk-XNQLZPJ5.js"><link rel="modulepreload" href="chunk-7CGTOI24.js"><script src="main-44VOP4YV.js" type="module"></script></body>
+  <app-root></app-root>
+<link rel="modulepreload" href="chunk-LITDOYSQ.js"><link rel="modulepreload" href="chunk-X6BSKXJL.js"><link rel="modulepreload" href="chunk-7CGTOI24.js"><script src="main-UI4GXBYD.js" type="module"></script></body>
 </html>
