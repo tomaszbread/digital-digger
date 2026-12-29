@@ -1,0 +1,1 @@
+import{D as a,Z as o}from"./chunk-ETTGVURF.js";var t=class e{paused=o(!1);static \u0275fac=function(n){return new(n||e)};static \u0275prov=a({token:e,factory:e.\u0275fac,providedIn:"root"})};export{t as a};

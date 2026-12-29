@@ -2,4 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://digitaldigger.app/</loc></url>
   <url><loc>https://digitaldigger.app/article/</loc></url>
+  <url><loc>https://digitaldigger.app/sample-manager/</loc></url>
+  <url><loc>https://digitaldigger.app/stem-splitter/</loc></url>
+  <url><loc>https://digitaldigger.app/sample-editor/</loc></url>
 </urlset>
